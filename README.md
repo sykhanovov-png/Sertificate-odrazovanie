@@ -11,3 +11,7 @@
 [Сертификат Сеть и сетевые протоколы (PDF)](images/sertificate4.pdf)
 
 [Сертификат Виртуализация (PDF)](images/sertificate5.pdf)
+
+[Сертификат Автоматизация и CI/CD (PDF)](images/sertificate6.pdf)
+
+[Сертификат Управление серверами и сайтами с ispmanager (PDF)](images/sertificate7.pdf)
